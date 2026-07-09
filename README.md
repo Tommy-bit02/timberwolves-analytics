@@ -16,17 +16,12 @@ This is a **4-team mega trade** involving the Timberwolves, Charlotte Hornets, B
 **Minnesota receives:**
 - 🏀 **LaMelo Ball** (from Charlotte)
 - 🏀 **Josh Green** (from Charlotte)
-- 🏀 **Mouhamadou Gueye** (from Chicago via Bulls)
+- 🏀 **Mouhamadou Gueye** (from Chicago)
 - 🏀 **No. 33 Pick** (from Brooklyn)
 
 **Minnesota sends:**
 - Julius Randle + No. 28 Pick → Brooklyn Nets
 - Naz Reid + 2033 Unprotected 1st + 3 First-Round Pick Swaps (2028, 2029, 2030) + 3 Second-Round Picks (2029, 2032, 2033) → Charlotte Hornets
-
-**Side deals:**
-- Brooklyn sends Nic Claxton → Chicago Bulls
-- Mike Conley departs in free agency → Boston Celtics
-- Ayo Dosunmu re-signs: 5-year, $112M extension
 
 ---
 
@@ -34,7 +29,7 @@ This is a **4-team mega trade** involving the Timberwolves, Charlotte Hornets, B
 
 ### Chart 1 — 4-Team Trade Structure, Roster Impact & Win Ceiling
 
-![Trade Era](outputs/chart1_trade_era.png)
+![Trade Era](chart1_trade_era.png)
 
 **Reading this chart:**
 - **Top panel:** Full 4-team trade flow diagram — who went where and why it was delayed
@@ -45,15 +40,39 @@ This is a **4-team mega trade** involving the Timberwolves, Charlotte Hornets, B
 
 ---
 
-### Chart 2 — LaMelo Career Arc & Why Ant + LaMelo Works
+### Chart 2 — Roster Analysis & Salary vs Impact
 
-![LaMelo Era](outputs/chart2_lamelo_era.png)
+![Roster Analysis](chart1_roster_analysis.png)
 
 **Reading this chart:**
-- **Top-left:** LaMelo's career PPG and APG arc — healthy in 2024-25 (20.1 PPG / 7.1 APG) and projected to reach ~22 PPG in Minnesota
+- Player impact scores across the full roster
+- Salary vs impact scatter — who is giving the Wolves good value
+- Trade asset breakdown pie
+- Key 2025-26 storylines panel
+
+---
+
+### Chart 3 — LaMelo Career Arc & Why Ant + LaMelo Works
+
+![LaMelo Era](chart2_lamelo_era.png)
+
+**Reading this chart:**
+- **Top-left:** LaMelo's career PPG and APG — healthy in 2024-25 (20.1 PPG / 7.1 APG), projected ~22 PPG in Minnesota
 - **Top-right:** Why the Ant + LaMelo pairing makes basketball sense
-- **Bottom-left:** Roster age distribution — young core (avg age 25.8)
+- **Bottom-left:** Roster age distribution — young core averaging 25.8 years old
 - **Bottom-right:** Full payroll breakdown
+
+---
+
+### Chart 4 — Win Ceiling Trajectory & Payroll
+
+![Win Ceiling](chart2_win_ceiling.png)
+
+**Reading this chart:**
+- Three-scenario win projection (38W pessimistic → 56W optimistic)
+- Chemistry timeline — new backcourt needs 2-3 months to fully click
+- Age distribution pie
+- Full salary bar chart
 
 ---
 
@@ -87,11 +106,11 @@ This is a **4-team mega trade** involving the Timberwolves, Charlotte Hornets, B
 
 ## 🔬 Sources
 
-> [1] ESPN — LaMelo Ball trade grades, June 2026  
-> [2] NBA.com — Official transaction tracker, July 2026  
-> [3] Yahoo Sports — Why LaMelo was traded to Timberwolves  
-> [4] Clutch Points — Why 4-team trade hasn't been finalized (Mo Gueye eligibility)  
-> [5] Minnesota Sports Fan / SKOR North — Darren Wolfson reporting, July 9 2026  
+> [1] ESPN — LaMelo Ball trade grades, June 2026
+> [2] NBA.com — Official transaction tracker, July 2026
+> [3] Yahoo Sports — Why LaMelo was traded to Timberwolves
+> [4] Clutch Points — Why 4-team trade hasn't been finalized
+> [5] SKOR North / Darren Wolfson — July 9 2026 reporting
 > [6] Basketball Reference — Player statistics 2024-25
 
 ---
@@ -99,8 +118,8 @@ This is a **4-team mega trade** involving the Timberwolves, Charlotte Hornets, B
 ## 🚀 Setup
 
 ```bash
-git clone https://github.com/Tommy-bit02/timberwolves-2026.git
-cd timberwolves-2026
+git clone https://github.com/Tommy-bit02/timberwolves-analytics.git
+cd timberwolves-analytics
 pip install -r requirements.txt
 python src/01_wolves_2026.py
 ```
@@ -108,5 +127,3 @@ python src/01_wolves_2026.py
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
-
-*Companion projects: [Kawhi Injury Analytics](https://github.com/Tommy-bit02/kawhi-injury-analytics) · [2026 NBA Rookies](https://github.com/Tommy-bit02/nba-rookies-2026) · [Sports Sentiment & Revenue](https://github.com/Tommy-bit02/sports-sentiment-revenue)*
