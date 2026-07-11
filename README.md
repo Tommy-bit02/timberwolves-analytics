@@ -3,7 +3,7 @@
 
 > ⚠️ Portfolio & educational use only · Source: ESPN / NBA.com / Yahoo Sports / Clutch Points · 2026
 >
-> 🏀 **Personal Note:** As a Minnesota resident and Wolves fan, this is the most exciting offseason in franchise history. Go Wolves. 🐺
+> 🏀 **Personal Note:** As a Minnesota resident and A basketball aficionado , this is the most exciting offseason in franchise history. Go Wolves. 🐺
 
 ---
 
